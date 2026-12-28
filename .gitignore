@@ -1,0 +1,31 @@
+# 本地数据包（按任务书在本地解压，不提交）
+exp/*/data/
+
+# 编译器/链接器中间文件与可执行文件
+*.o
+*.obj
+*.d
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# IDE 工程和生成目录
+.sln
+.vcxproj
+.vcxproj.filters
+.vcxproj.user
+.vs/
+build/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+
+# 本地辅助脚本与临时文件
+tools/
+*.stackdump
+*.out
